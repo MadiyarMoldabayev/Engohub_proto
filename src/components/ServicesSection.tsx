@@ -58,25 +58,28 @@ export default function ServicesSection() {
         
         <div className="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
           <div className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-2 xl:grid-cols-4">
-            {servicePackages.map((pkg) => (
-              <div key={pkg.name} className={`card hover:shadow-xl transition-all duration-200 relative ${pkg.popular ? 'ring-2 ring-primary-600' : ''}`}>
+            {servicePackages.map((pkg, index) => (
+              <div key={pkg.name} className={`card hover:shadow-xl transition-all duration-300 relative group hover:scale-105 ${pkg.popular ? 'ring-2 ring-primary-600' : ''}`}
+                   style={{ animationDelay: `${index * 100}ms` }}>
                 {pkg.popular && (
-                  <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
-                    <span className="bg-primary-600 text-white px-3 py-1 text-sm font-medium rounded-full">
+                  <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 animate-pulse">
+                    <span className="bg-primary-600 text-white px-3 py-1 text-sm font-medium rounded-full shadow-lg">
                       Популярный
                     </span>
                   </div>
                 )}
                 <div className="text-center">
-                  <pkg.icon className="h-8 w-8 mx-auto text-primary-600 mb-4" />
-                  <h3 className="text-xl font-bold text-gray-900">{pkg.name}</h3>
-                  <p className="text-2xl font-bold text-primary-600 mt-2">{pkg.price}</p>
+                  <div className="group-hover:scale-110 transition-transform duration-300">
+                    <pkg.icon className="h-8 w-8 mx-auto text-primary-600 mb-4" />
+                  </div>
+                  <h3 className="text-xl font-bold text-gray-900 group-hover:text-primary-600 transition-colors duration-300">{pkg.name}</h3>
+                  <p className="text-2xl font-bold text-primary-600 mt-2 group-hover:scale-105 transition-transform duration-300">{pkg.price}</p>
                 </div>
-                <p className="mt-4 text-sm text-gray-600 text-center">{pkg.description}</p>
+                <p className="mt-4 text-sm text-gray-600 text-center group-hover:text-gray-700 transition-colors duration-300">{pkg.description}</p>
                 <ul className="mt-6 space-y-2">
-                  {pkg.features.map((feature, index) => (
-                    <li key={index} className="flex items-center text-sm text-gray-600">
-                      <CheckIcon className="h-4 w-4 text-primary-600 mr-2 flex-shrink-0" />
+                  {pkg.features.map((feature, featureIndex) => (
+                    <li key={featureIndex} className="flex items-center text-sm text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                      <CheckIcon className="h-4 w-4 text-primary-600 mr-2 flex-shrink-0 group-hover:scale-110 transition-transform duration-300" />
                       {feature}
                     </li>
                   ))}
@@ -84,10 +87,10 @@ export default function ServicesSection() {
                 <div className="mt-6">
                   <Link
                     href="/contact"
-                    className={`w-full text-center block py-2 px-4 rounded-lg font-medium transition-colors ${
+                    className={`w-full text-center block py-2 px-4 rounded-lg font-medium transition-all duration-300 hover:shadow-md ${
                       pkg.popular 
-                        ? 'bg-primary-600 text-white hover:bg-primary-700' 
-                        : 'bg-gray-200 text-gray-900 hover:bg-gray-300'
+                        ? 'bg-primary-600 text-white hover:bg-primary-700 hover:scale-105' 
+                        : 'bg-gray-200 text-gray-900 hover:bg-gray-300 hover:scale-105'
                     }`}
                   >
                     Выбрать пакет

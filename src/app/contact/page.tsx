@@ -1,0 +1,370 @@
+'use client'
+
+import { Metadata } from 'next'
+import { useState } from 'react'
+import { 
+  MapPinIcon, 
+  PhoneIcon, 
+  EnvelopeIcon,
+  ClockIcon,
+  CheckIcon
+} from '@heroicons/react/24/outline'
+
+export const metadata: Metadata = {
+  title: 'Контакты - NGO Consult Hub',
+  description: 'Свяжитесь с нами. Адрес: Астана, ул. Тәуелсіздік, 56/3. Email: info@ngoconsult.kz',
+}
+
+const contactInfo = {
+  address: 'Астана, ул. Тәуелсіздік, 56/3',
+  email: 'info@ngoconsult.kz',
+  phone: '+7 (7172) 123-456',
+  workingHours: 'Пн-Пт: 9:00 - 18:00 (GMT+6)',
+  languages: ['Русский', 'Казахский', 'Английский'],
+}
+
+const socialMedia = [
+  {
+    name: 'Facebook',
+    url: 'https://facebook.com/ngoconsult',
+    icon: '📘',
+  },
+  {
+    name: 'Instagram',
+    url: 'https://instagram.com/ngoconsult',
+    icon: '📷',
+  },
+  {
+    name: 'LinkedIn',
+    url: 'https://linkedin.com/company/ngoconsult',
+    icon: '💼',
+  },
+]
+
+export default function ContactPage() {
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    phone: '',
+    organization: '',
+    service: '',
+    message: '',
+    consent: false,
+  })
+
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [isSubmitted, setIsSubmitted] = useState(false)
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault()
+    setIsSubmitting(true)
+    
+    // Simulate form submission
+    await new Promise(resolve => setTimeout(resolve, 2000))
+    
+    setIsSubmitting(false)
+    setIsSubmitted(true)
+    
+    // Reset form after 3 seconds
+    setTimeout(() => {
+      setIsSubmitted(false)
+      setFormData({
+        name: '',
+        email: '',
+        phone: '',
+        organization: '',
+        service: '',
+        message: '',
+        consent: false,
+      })
+    }, 3000)
+  }
+
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+    const { name, value, type } = e.target
+    setFormData(prev => ({
+      ...prev,
+      [name]: type === 'checkbox' ? (e.target as HTMLInputElement).checked : value
+    }))
+  }
+
+  return (
+    <div className="min-h-screen bg-white">
+      {/* Hero Section */}
+      <div className="bg-gradient-to-r from-primary-600 to-primary-800 py-24">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="text-center">
+            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
+              Свяжитесь с нами
+            </h1>
+            <p className="mt-6 text-lg leading-8 text-primary-100 max-w-3xl mx-auto">
+              Готовы помочь вашей НПО стать более эффективной? Свяжитесь с нами для 
+              бесплатной консультации или получения дополнительной информации.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {/* Contact Information */}
+      <div className="py-24">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
+            {/* Contact Form */}
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-8">Записаться на консультацию</h2>
+              
+              {isSubmitted ? (
+                <div className="bg-green-50 border border-green-200 rounded-lg p-6 text-center">
+                  <CheckIcon className="h-12 w-12 text-green-600 mx-auto mb-4" />
+                  <h3 className="text-lg font-semibold text-green-800 mb-2">Заявка отправлена!</h3>
+                  <p className="text-green-700">
+                    Спасибо за обращение. Мы свяжемся с вами в течение 24 часов.
+                  </p>
+                </div>
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-6">
+                  <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                    <div>
+                      <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
+                        Имя *
+                      </label>
+                      <input
+                        type="text"
+                        name="name"
+                        id="name"
+                        required
+                        value={formData.name}
+                        onChange={handleInputChange}
+                        className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500"
+                        placeholder="Ваше имя"
+                      />
+                    </div>
+                    
+                    <div>
+                      <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
+                        Email *
+                      </label>
+                      <input
+                        type="email"
+                        name="email"
+                        id="email"
+                        required
+                        value={formData.email}
+                        onChange={handleInputChange}
+                        className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500"
+                        placeholder="your@email.com"
+                      />
+                    </div>
+                  </div>
+                  
+                  <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                    <div>
+                      <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-2">
+                        Телефон
+                      </label>
+                      <input
+                        type="tel"
+                        name="phone"
+                        id="phone"
+                        value={formData.phone}
+                        onChange={handleInputChange}
+                        className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500"
+                        placeholder="+7 (___) ___-__-__"
+                      />
+                    </div>
+                    
+                    <div>
+                      <label htmlFor="organization" className="block text-sm font-medium text-gray-700 mb-2">
+                        Организация
+                      </label>
+                      <input
+                        type="text"
+                        name="organization"
+                        id="organization"
+                        value={formData.organization}
+                        onChange={handleInputChange}
+                        className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500"
+                        placeholder="Название НПО"
+                      />
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <label htmlFor="service" className="block text-sm font-medium text-gray-700 mb-2">
+                      Интересующая услуга
+                    </label>
+                    <select
+                      name="service"
+                      id="service"
+                      value={formData.service}
+                      onChange={handleInputChange}
+                      className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500"
+                    >
+                      <option value="">Выберите услугу</option>
+                      <option value="consulting">Консалтинг</option>
+                      <option value="education">Образование</option>
+                      <option value="legal">Юридическое сопровождение</option>
+                      <option value="digital">Цифровизация</option>
+                      <option value="international">Международные проекты</option>
+                      <option value="other">Другое</option>
+                    </select>
+                  </div>
+                  
+                  <div>
+                    <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
+                      Сообщение *
+                    </label>
+                    <textarea
+                      name="message"
+                      id="message"
+                      rows={4}
+                      required
+                      value={formData.message}
+                      onChange={handleInputChange}
+                      className="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500"
+                      placeholder="Опишите ваш запрос или вопросы..."
+                    />
+                  </div>
+                  
+                  <div className="flex items-start">
+                    <input
+                      type="checkbox"
+                      name="consent"
+                      id="consent"
+                      required
+                      checked={formData.consent}
+                      onChange={handleInputChange}
+                      className="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 rounded mt-1"
+                    />
+                    <label htmlFor="consent" className="ml-2 text-sm text-gray-700">
+                      Я согласен на обработку персональных данных и получение информации о услугах *
+                    </label>
+                  </div>
+                  
+                  <button
+                    type="submit"
+                    disabled={isSubmitting}
+                    className="w-full bg-primary-600 text-white py-3 px-6 rounded-md hover:bg-primary-700 disabled:bg-gray-400 transition-colors flex items-center justify-center gap-2"
+                  >
+                    {isSubmitting ? (
+                      <>
+                        <div className="animate-spin rounded-full h-4 w-4 border-b-2 border-white"></div>
+                        Отправка...
+                      </>
+                    ) : (
+                      'Отправить заявку'
+                    )}
+                  </button>
+                </form>
+              )}
+            </div>
+
+            {/* Contact Info */}
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-8">Контактная информация</h2>
+              
+              <div className="space-y-6">
+                <div className="flex items-start gap-4">
+                  <MapPinIcon className="h-6 w-6 text-primary-600 mt-1" />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Адрес офиса</h3>
+                    <p className="text-gray-600">{contactInfo.address}</p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start gap-4">
+                  <PhoneIcon className="h-6 w-6 text-primary-600 mt-1" />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Телефон</h3>
+                    <p className="text-gray-600">{contactInfo.phone}</p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start gap-4">
+                  <EnvelopeIcon className="h-6 w-6 text-primary-600 mt-1" />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Email</h3>
+                    <p className="text-gray-600">{contactInfo.email}</p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start gap-4">
+                  <ClockIcon className="h-6 w-6 text-primary-600 mt-1" />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Часы работы</h3>
+                    <p className="text-gray-600">{contactInfo.workingHours}</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Languages */}
+              <div className="mt-8">
+                <h3 className="font-semibold text-gray-900 mb-3">Языки общения</h3>
+                <div className="flex flex-wrap gap-2">
+                  {contactInfo.languages.map((language) => (
+                    <span key={language} className="bg-primary-100 text-primary-800 px-3 py-1 text-sm font-medium rounded-full">
+                      {language}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Social Media */}
+              <div className="mt-8">
+                <h3 className="font-semibold text-gray-900 mb-3">Мы в социальных сетях</h3>
+                <div className="flex gap-4">
+                  {socialMedia.map((social) => (
+                    <a
+                      key={social.name}
+                      href={social.url}
+                      className="bg-gray-100 hover:bg-gray-200 p-3 rounded-lg transition-colors"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span className="text-lg">{social.icon}</span>
+                    </a>
+                  ))}
+                </div>
+              </div>
+
+              {/* Map Placeholder */}
+              <div className="mt-8">
+                <h3 className="font-semibold text-gray-900 mb-3">Как нас найти</h3>
+                <div className="bg-gray-200 h-64 rounded-lg flex items-center justify-center">
+                  <div className="text-center text-gray-500">
+                    <MapPinIcon className="h-12 w-12 mx-auto mb-2" />
+                    <p>Карта Google Maps</p>
+                    <p className="text-sm">ул. Тәуелсіздік, 56/3, Астана</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* CTA Section */}
+      <div className="bg-primary-600 py-16">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="mx-auto max-w-2xl text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-white">
+              Нужна помощь с финансами и отчётностью?
+            </h2>
+            <p className="mt-4 text-lg text-primary-100">
+              Забронируйте бесплатную консультацию на 20 минут прямо сейчас
+            </p>
+            
+            <div className="mt-8 flex items-center justify-center gap-x-6">
+              <button className="bg-white px-6 py-3 text-base font-semibold leading-7 text-primary-600 shadow-sm hover:bg-primary-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white rounded-lg transition-colors duration-200">
+                Забронировать консультацию
+              </button>
+              <button className="text-base font-semibold leading-7 text-white hover:text-primary-100 transition-colors duration-200">
+                Скачать каталог услуг
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
