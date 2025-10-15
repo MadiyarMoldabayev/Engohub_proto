@@ -1,49 +1,43 @@
 import Link from 'next/link'
 import { 
+  CurrencyDollarIcon, 
   ChartBarIcon, 
-  UserGroupIcon, 
   ShieldCheckIcon, 
   AcademicCapIcon,
   DocumentTextIcon,
-  CogIcon
+  CogIcon,
+  CheckIcon
 } from '@heroicons/react/24/outline'
 
-const services = [
+const servicePackages = [
   {
-    name: 'Project Management',
-    description: 'Comprehensive project planning, execution, and monitoring solutions.',
+    name: 'Базовый',
+    price: '50 000 тг/мес',
+    description: 'Бухгалтерия НПО (учёт поступлений/расходов), подготовка отчётности, консультация 1×/мес, проверка договоров доноров (до 2/мес).',
+    icon: CurrencyDollarIcon,
+    features: ['Бухгалтерский учёт', 'Подготовка отчётности', 'Консультации 1 раз/мес', 'Проверка договоров'],
+  },
+  {
+    name: 'Стандарт',
+    price: '150 000 тг/мес',
+    description: 'Всё из Базового + бюджетирование проектов, сопровождение грантовых отчетов, налоговая поддержка, внутренние регламенты.',
     icon: ChartBarIcon,
-    href: '/services#project-management',
+    features: ['Всё из Базового', 'Бюджетирование проектов', 'Грантовые отчёты', 'Налоговая поддержка'],
+    popular: true,
   },
   {
-    name: 'Resource Planning',
-    description: 'Optimize team allocation and resource utilization for maximum efficiency.',
-    icon: UserGroupIcon,
-    href: '/services#resource-planning',
-  },
-  {
-    name: 'Quality Assurance',
-    description: 'Implement robust QA processes and standards for consistent results.',
+    name: 'Премиум',
+    price: '350 000 тг/мес',
+    description: 'Всё из Стандарта + аудит готовности к донорским проверкам, настройка управленческой отчётности, автоматизация (ERP/CRM), обучение команды.',
     icon: ShieldCheckIcon,
-    href: '/services#quality-assurance',
+    features: ['Всё из Стандарта', 'Аудит готовности', 'Управленческая отчётность', 'Автоматизация процессов'],
   },
   {
-    name: 'Training & Development',
-    description: 'Professional development programs and certification courses.',
-    icon: AcademicCapIcon,
-    href: '/trainings',
-  },
-  {
-    name: 'Documentation Hub',
-    description: 'Centralized knowledge management and documentation systems.',
-    icon: DocumentTextIcon,
-    href: '/services#documentation',
-  },
-  {
-    name: 'Technical Consulting',
-    description: 'Expert guidance on engineering challenges and best practices.',
+    name: 'Специальные услуги',
+    price: 'от 100 000 тг',
+    description: 'Разработка устава/политик, подготовка к грантовому конкурсу, независимая финансовая диагностика, внедрение цифровых решений.',
     icon: CogIcon,
-    href: '/services#consulting',
+    features: ['Разработка устава', 'Подготовка к конкурсам', 'Финансовая диагностика', 'Цифровые решения'],
   },
 ]
 
@@ -52,36 +46,56 @@ export default function ServicesSection() {
     <div className="py-24 sm:py-32 bg-gray-50">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:text-center">
-          <h2 className="text-base font-semibold leading-7 text-primary-600">Our Services</h2>
+          <h2 className="text-base font-semibold leading-7 text-primary-600">Наши услуги</h2>
           <p className="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-            Comprehensive engineering solutions
+            Пакеты услуг
           </p>
           <p className="mt-6 text-lg leading-8 text-gray-600">
-            We offer dedicated engineering services and in-depth training to empower teams, 
-            helping them achieve their goals with greater efficiency and impact.
+            Выберите подходящий пакет услуг для вашей НПО. Мы предлагаем гибкие решения 
+            для организаций любого размера.
           </p>
         </div>
         
         <div className="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
-          <dl className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
-            {services.map((service) => (
-              <div key={service.name} className="card hover:shadow-xl transition-all duration-200">
-                <dt className="flex items-center gap-x-3 text-base font-semibold leading-7 text-gray-900">
-                  <service.icon className="h-5 w-5 flex-none text-primary-600" aria-hidden="true" />
-                  {service.name}
-                </dt>
-                <dd className="mt-4 flex flex-auto flex-col text-base leading-7 text-gray-600">
-                  <p className="flex-auto mb-4">{service.description}</p>
+          <div className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-2 xl:grid-cols-4">
+            {servicePackages.map((pkg) => (
+              <div key={pkg.name} className={`card hover:shadow-xl transition-all duration-200 relative ${pkg.popular ? 'ring-2 ring-primary-600' : ''}`}>
+                {pkg.popular && (
+                  <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                    <span className="bg-primary-600 text-white px-3 py-1 text-sm font-medium rounded-full">
+                      Популярный
+                    </span>
+                  </div>
+                )}
+                <div className="text-center">
+                  <pkg.icon className="h-8 w-8 mx-auto text-primary-600 mb-4" />
+                  <h3 className="text-xl font-bold text-gray-900">{pkg.name}</h3>
+                  <p className="text-2xl font-bold text-primary-600 mt-2">{pkg.price}</p>
+                </div>
+                <p className="mt-4 text-sm text-gray-600 text-center">{pkg.description}</p>
+                <ul className="mt-6 space-y-2">
+                  {pkg.features.map((feature, index) => (
+                    <li key={index} className="flex items-center text-sm text-gray-600">
+                      <CheckIcon className="h-4 w-4 text-primary-600 mr-2 flex-shrink-0" />
+                      {feature}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-6">
                   <Link
-                    href={service.href}
-                    className="text-primary-600 hover:text-primary-700 font-medium text-sm"
+                    href="/contact"
+                    className={`w-full text-center block py-2 px-4 rounded-lg font-medium transition-colors ${
+                      pkg.popular 
+                        ? 'bg-primary-600 text-white hover:bg-primary-700' 
+                        : 'bg-gray-200 text-gray-900 hover:bg-gray-300'
+                    }`}
                   >
-                    Learn more →
+                    Выбрать пакет
                   </Link>
-                </dd>
+                </div>
               </div>
             ))}
-          </dl>
+          </div>
         </div>
         
         <div className="mt-16 flex justify-center">
@@ -89,7 +103,7 @@ export default function ServicesSection() {
             href="/services"
             className="btn-primary"
           >
-            View All Services
+            Смотреть все пакеты
           </Link>
         </div>
       </div>

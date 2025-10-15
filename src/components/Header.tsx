@@ -5,12 +5,12 @@ import Link from 'next/link'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 
 const navigation = [
-  { name: 'About', href: '/about' },
-  { name: 'Services', href: '/services' },
-  { name: 'Trainings', href: '/trainings' },
-  { name: 'Projects', href: '/projects' },
-  { name: 'Resources', href: '/resources' },
-  { name: 'Contact', href: '/contact' },
+  { name: 'О нас', href: '/about' },
+  { name: 'Услуги', href: '/services' },
+  { name: 'Обучение', href: '/trainings' },
+  { name: 'Проекты', href: '/projects' },
+  { name: 'Ресурсы', href: '/resources' },
+  { name: 'Контакты', href: '/contact' },
 ]
 
 export default function Header() {
@@ -21,7 +21,7 @@ export default function Header() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5">
-            <span className="text-2xl font-bold text-primary-600">Engohub</span>
+            <span className="text-2xl font-bold text-primary-600">NGO Consult Hub</span>
           </Link>
         </div>
         
@@ -53,7 +53,7 @@ export default function Header() {
             href="/contact"
             className="btn-primary"
           >
-            Get Started
+            Связаться
           </Link>
         </div>
       </nav>
@@ -65,7 +65,7 @@ export default function Header() {
           <div className="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
             <div className="flex items-center justify-between">
               <Link href="/" className="-m-1.5 p-1.5">
-                <span className="text-2xl font-bold text-primary-600">Engohub</span>
+                <span className="text-2xl font-bold text-primary-600">NGO Consult Hub</span>
               </Link>
               <button
                 type="button"
@@ -96,7 +96,7 @@ export default function Header() {
                     className="btn-primary w-full text-center"
                     onClick={() => setMobileMenuOpen(false)}
                   >
-                    Get Started
+                    Связаться
                   </Link>
                 </div>
               </div>

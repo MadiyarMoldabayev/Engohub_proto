@@ -17,27 +17,26 @@ export default function HeroSection() {
       <div className="mx-auto max-w-4xl py-32 sm:py-48 lg:py-56">
         <div className="text-center">
           <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
-            Engineering Hub
+            Поддержка НПО. Развитие. Устойчивость.
           </h1>
-          <p className="mt-6 text-lg leading-8 text-gray-600 max-w-2xl mx-auto">
-            Empowering engineering teams with comprehensive project management, 
-            resource optimization, and professional development solutions for 
-            sustainable success and innovation.
+          <p className="mt-6 text-lg leading-8 text-gray-600 max-w-3xl mx-auto">
+            Мы помогаем НПО Казахстана и Центральной Азии быть прозрачными, устойчивыми и эффективными: 
+            финансы, право, управление, цифровизация.
           </p>
           <div className="mt-10 flex items-center justify-center gap-x-6">
             <Link
-              href="/contact"
+              href="/services"
               className="btn-primary inline-flex items-center gap-2"
             >
-              Get Started
+              Услуги
               <ArrowRightIcon className="h-4 w-4" />
             </Link>
             <Link
-              href="/trainings"
+              href="/contact"
               className="btn-secondary inline-flex items-center gap-2"
             >
               <PlayIcon className="h-4 w-4" />
-              Watch Demo
+              Связаться
             </Link>
           </div>
         </div>

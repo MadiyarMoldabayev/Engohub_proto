@@ -6,10 +6,10 @@ import {
 } from '@heroicons/react/24/outline'
 
 const stats = [
-  { name: 'Projects Completed', value: '500+', icon: ArrowTrendingUpIcon },
-  { name: 'Time Saved', value: '40%', icon: ClockIcon },
-  { name: 'Cost Reduction', value: '25%', icon: CurrencyDollarIcon },
-  { name: 'Teams Empowered', value: '100+', icon: UserGroupIcon },
+  { name: 'НПО обслужили', value: '50+', icon: UserGroupIcon },
+  { name: 'Проектов поддержали', value: '200+', icon: ArrowTrendingUpIcon },
+  { name: 'Экономия времени', value: '60%', icon: ClockIcon },
+  { name: 'Снижение расходов', value: '30%', icon: CurrencyDollarIcon },
 ]
 
 export default function FeaturesSection() {
@@ -19,10 +19,11 @@ export default function FeaturesSection() {
         <div className="mx-auto max-w-2xl lg:max-w-none">
           <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Proven Results
+              Наши результаты
             </h2>
             <p className="mt-4 text-lg leading-8 text-gray-600">
-              Our solutions deliver measurable improvements in efficiency, cost, and team performance.
+              Мы помогаем НПО достигать измеримых улучшений в эффективности, 
+              прозрачности и устойчивости.
             </p>
           </div>
           

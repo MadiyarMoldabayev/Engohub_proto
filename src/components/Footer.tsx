@@ -2,30 +2,30 @@ import Link from 'next/link'
 
 const navigation = {
   main: [
-    { name: 'About', href: '/about' },
-    { name: 'Services', href: '/services' },
-    { name: 'Trainings', href: '/trainings' },
-    { name: 'Projects', href: '/projects' },
-    { name: 'Resources', href: '/resources' },
-    { name: 'Contact', href: '/contact' },
+    { name: 'О нас', href: '/about' },
+    { name: 'Услуги', href: '/services' },
+    { name: 'Обучение', href: '/trainings' },
+    { name: 'Проекты', href: '/projects' },
+    { name: 'Ресурсы', href: '/resources' },
+    { name: 'Контакты', href: '/contact' },
   ],
   services: [
-    { name: 'Project Management', href: '/services#project-management' },
-    { name: 'Resource Planning', href: '/services#resource-planning' },
-    { name: 'Quality Assurance', href: '/services#quality-assurance' },
-    { name: 'Technical Consulting', href: '/services#consulting' },
+    { name: 'Консалтинг', href: '/services#consulting' },
+    { name: 'Образование', href: '/services#education' },
+    { name: 'Юридическое сопровождение', href: '/services#legal' },
+    { name: 'Цифровизация', href: '/services#digital' },
   ],
   resources: [
-    { name: 'Documentation', href: '/resources#documentation' },
-    { name: 'Best Practices', href: '/resources#best-practices' },
-    { name: 'Case Studies', href: '/resources#case-studies' },
-    { name: 'News & Updates', href: '/resources#news' },
+    { name: 'Библиотека знаний', href: '/resources#library' },
+    { name: 'Шаблоны документов', href: '/resources#templates' },
+    { name: 'Чек-листы', href: '/resources#checklists' },
+    { name: 'Видео-уроки', href: '/resources#videos' },
   ],
   support: [
-    { name: 'Help Center', href: '/support' },
-    { name: 'Contact Us', href: '/contact' },
-    { name: 'Privacy Policy', href: '/privacy' },
-    { name: 'Terms of Service', href: '/terms' },
+    { name: 'Помощь', href: '/support' },
+    { name: 'Контакты', href: '/contact' },
+    { name: 'Политика конфиденциальности', href: '/privacy' },
+    { name: 'Условия использования', href: '/terms' },
   ],
 }
 
@@ -39,11 +39,11 @@ export default function Footer() {
         <div className="xl:grid xl:grid-cols-3 xl:gap-8">
           <div className="space-y-8">
             <Link href="/" className="flex items-center">
-              <span className="text-2xl font-bold text-white">Engohub</span>
+              <span className="text-2xl font-bold text-white">NGO Consult Hub</span>
             </Link>
             <p className="text-sm leading-6 text-gray-300">
-              Empowering engineering teams with comprehensive management solutions, 
-              training, and resources for sustainable success.
+              Помогаем НПО Казахстана и Центральной Азии быть прозрачными, 
+              устойчивыми и эффективными через финансы, право, управление и цифровизацию.
             </p>
             <div className="flex space-x-6">
               <a href="#" className="text-gray-400 hover:text-gray-300">
@@ -69,7 +69,7 @@ export default function Footer() {
           <div className="mt-16 grid grid-cols-2 gap-8 xl:col-span-2 xl:mt-0">
             <div className="md:grid md:grid-cols-2 md:gap-8">
               <div>
-                <h3 className="text-sm font-semibold leading-6 text-white">Services</h3>
+                <h3 className="text-sm font-semibold leading-6 text-white">Услуги</h3>
                 <ul role="list" className="mt-6 space-y-4">
                   {navigation.services.map((item) => (
                     <li key={item.name}>
@@ -81,7 +81,7 @@ export default function Footer() {
                 </ul>
               </div>
               <div className="mt-10 md:mt-0">
-                <h3 className="text-sm font-semibold leading-6 text-white">Resources</h3>
+                <h3 className="text-sm font-semibold leading-6 text-white">Ресурсы</h3>
                 <ul role="list" className="mt-6 space-y-4">
                   {navigation.resources.map((item) => (
                     <li key={item.name}>
@@ -95,7 +95,7 @@ export default function Footer() {
             </div>
             <div className="md:grid md:grid-cols-2 md:gap-8">
               <div>
-                <h3 className="text-sm font-semibold leading-6 text-white">Company</h3>
+                <h3 className="text-sm font-semibold leading-6 text-white">Компания</h3>
                 <ul role="list" className="mt-6 space-y-4">
                   {navigation.main.map((item) => (
                     <li key={item.name}>
@@ -107,7 +107,7 @@ export default function Footer() {
                 </ul>
               </div>
               <div className="mt-10 md:mt-0">
-                <h3 className="text-sm font-semibold leading-6 text-white">Support</h3>
+                <h3 className="text-sm font-semibold leading-6 text-white">Поддержка</h3>
                 <ul role="list" className="mt-6 space-y-4">
                   {navigation.support.map((item) => (
                     <li key={item.name}>
@@ -123,7 +123,7 @@ export default function Footer() {
         </div>
         <div className="mt-16 border-t border-white/10 pt-8 sm:mt-20 lg:mt-24">
           <p className="text-xs leading-5 text-gray-400">
-            &copy; 2024 Engohub. All rights reserved.
+            &copy; 2024 NGO Consult Hub. Все права защищены.
           </p>
         </div>
       </div>

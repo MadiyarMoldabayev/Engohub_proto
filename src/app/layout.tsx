@@ -7,15 +7,15 @@ import Footer from '@/components/Footer'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Engohub - Engineering Hub',
-  description: 'A comprehensive platform for engineering resources, project management, and professional development.',
-  keywords: ['engineering', 'project management', 'resources', 'training', 'consulting'],
-  authors: [{ name: 'MadiyarMoldabayev' }],
+  title: 'NGO Consult Hub - Поддержка НПО Казахстана и Центральной Азии',
+  description: 'Мы помогаем НПО быть прозрачными, устойчивыми и эффективными: финансы, право, управление, цифровизация.',
+  keywords: ['НПО', 'некоммерческие организации', 'финансы НПО', 'консалтинг', 'гранты', 'отчётность', 'Казахстан', 'Центральная Азия'],
+  authors: [{ name: 'NGO Consult Hub' }],
   openGraph: {
-    title: 'Engohub - Engineering Hub',
-    description: 'A comprehensive platform for engineering resources and management',
+    title: 'NGO Consult Hub - Поддержка НПО',
+    description: 'Финансы, право, управление и цифровизация для НПО Казахстана и Центральной Азии',
     type: 'website',
-    locale: 'en_US',
+    locale: 'ru_RU',
   },
 }
 
