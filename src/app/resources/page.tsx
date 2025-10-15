@@ -249,7 +249,7 @@ export default function ResourcesPage() {
                 onChange={(e) => setShowFeatured(e.target.checked)}
                 className="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 rounded"
               />
-              <label htmlFor="featured" className="ml-2 text-sm text-gray-700">
+              <label htmlFor="featured" className="ml-2 text-sm text-gray-800 font-medium">
                 Показать только рекомендуемые материалы
               </label>
             </div>

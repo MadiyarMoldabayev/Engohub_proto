@@ -236,7 +236,7 @@ export default function ContactPage() {
                       onChange={handleInputChange}
                       className="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 rounded mt-1"
                     />
-                    <label htmlFor="consent" className="ml-2 text-sm text-gray-700">
+                    <label htmlFor="consent" className="ml-2 text-sm text-gray-800 font-medium">
                       Я согласен на обработку персональных данных и получение информации о услугах *
                     </label>
                   </div>
