@@ -1,6 +1,5 @@
 'use client'
 
-import { Metadata } from 'next'
 import { useState } from 'react'
 import { CheckIcon, XMarkIcon, CalculatorIcon, ArrowRightIcon } from '@heroicons/react/24/outline'
 

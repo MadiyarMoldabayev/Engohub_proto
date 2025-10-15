@@ -1,6 +1,5 @@
 'use client'
 
-import { Metadata } from 'next'
 import { useState } from 'react'
 import { 
   MapPinIcon, 
@@ -9,11 +8,6 @@ import {
   ClockIcon,
   CheckIcon
 } from '@heroicons/react/24/outline'
-
-export const metadata: Metadata = {
-  title: 'Контакты - NGO Consult Hub',
-  description: 'Свяжитесь с нами. Адрес: Астана, ул. Тәуелсіздік, 56/3. Email: info@ngoconsult.kz',
-}
 
 const contactInfo = {
   address: 'Астана, ул. Тәуелсіздік, 56/3',
