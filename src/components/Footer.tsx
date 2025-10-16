@@ -12,6 +12,7 @@ const navigation = {
   services: [
     { name: 'Консалтинг', href: '/services#consulting' },
     { name: 'Образование', href: '/services#education' },
+    { name: 'Менторство', href: '/trainings#mentorship' },
     { name: 'Юридическое сопровождение', href: '/services#legal' },
     { name: 'Цифровизация', href: '/services#digital' },
   ],

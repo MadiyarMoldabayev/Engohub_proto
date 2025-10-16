@@ -11,6 +11,10 @@ const keyDirections = [
     description: 'Обучение команд НПО современным методам финансового управления и отчётности.',
   },
   {
+    name: 'Менторство',
+    description: 'Персональное наставничество для молодых НПО и трекинг развития волонтёров.',
+  },
+  {
     name: 'Юридическое сопровождение',
     description: 'Помощь в правовых вопросах, разработка политик и процедур.',
   },
@@ -42,7 +46,7 @@ export default function AboutSection() {
         
         <div className="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
           <h3 className="text-2xl font-bold text-center mb-12 text-gray-900">Ключевые направления</h3>
-          <dl className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-5">
+          <dl className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
             {keyDirections.map((direction) => (
               <div key={direction.name} className="flex flex-col text-center">
                 <dt className="flex items-center justify-center gap-x-3 text-base font-semibold leading-7 text-gray-900 mb-4">

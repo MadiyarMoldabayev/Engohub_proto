@@ -1,5 +1,5 @@
 import { Metadata } from 'next'
-import { CheckIcon, ClockIcon, UsersIcon, AcademicCapIcon, PlayIcon } from '@heroicons/react/24/outline'
+import { CheckIcon, ClockIcon, UsersIcon, AcademicCapIcon, PlayIcon, UserGroupIcon } from '@heroicons/react/24/outline'
 
 export const metadata: Metadata = {
   title: 'Обучение и тренинги - NGO Consult Hub',
@@ -276,6 +276,211 @@ export default function TrainingsPage() {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Mentorship & Tracking */}
+      <div className="py-24">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="mx-auto max-w-2xl lg:text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+              Менторство и трекинг
+            </h2>
+            <p className="mt-6 text-lg leading-8 text-gray-600">
+              Поддержка молодых НПО и волонтёров через персональное менторство и систематический трекинг развития
+            </p>
+          </div>
+          
+          <div className="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
+            <div className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-2">
+              {/* Young NGOs Mentorship */}
+              <div className="bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="bg-green-100 p-3 rounded-lg">
+                    <UserGroupIcon className="h-8 w-8 text-green-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-gray-900">Менторство для молодых НПО</h3>
+                    <p className="text-sm text-gray-600">Программа поддержки новых организаций</p>
+                  </div>
+                </div>
+                
+                <div className="space-y-4 mb-6">
+                  <div className="flex items-start gap-3">
+                    <CheckIcon className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Персональный ментор</h4>
+                      <p className="text-sm text-gray-600">Назначение опытного ментора из сферы НПО</p>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <CheckIcon className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Еженедельные встречи</h4>
+                      <p className="text-sm text-gray-600">Регулярные консультации и обсуждение проблем</p>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <CheckIcon className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Помощь с документацией</h4>
+                      <p className="text-sm text-gray-600">Поддержка в регистрации, лицензировании, отчётности</p>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <CheckIcon className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Поиск финансирования</h4>
+                      <p className="text-sm text-gray-600">Помощь в поиске доноров и написании заявок</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="bg-green-50 rounded-lg p-4 mb-6">
+                  <div className="flex items-center gap-2 mb-2">
+                    <ClockIcon className="h-5 w-5 text-green-600" />
+                    <span className="font-semibold text-green-800">Продолжительность: 6-12 месяцев</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <UsersIcon className="h-5 w-5 text-green-600" />
+                    <span className="text-green-700">До 10 молодых НПО в год</span>
+                  </div>
+                </div>
+                
+                <button className="w-full bg-green-600 text-white py-3 px-4 rounded-lg hover:bg-green-700 transition-colors font-medium">
+                  Подать заявку на менторство
+                </button>
+              </div>
+              
+              {/* Young Volunteers Tracking */}
+              <div className="bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="bg-blue-100 p-3 rounded-lg">
+                    <AcademicCapIcon className="h-8 w-8 text-blue-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-gray-900">Трекинг молодых волонтёров</h3>
+                    <p className="text-sm text-gray-600">Система развития и поддержки волонтёрского движения</p>
+                  </div>
+                </div>
+                
+                <div className="space-y-4 mb-6">
+                  <div className="flex items-start gap-3">
+                    <CheckIcon className="h-5 w-5 text-blue-600 mt-1 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Индивидуальный план развития</h4>
+                      <p className="text-sm text-gray-600">Составление персональной траектории роста</p>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <CheckIcon className="h-5 w-5 text-blue-600 mt-1 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Ежемесячный мониторинг</h4>
+                      <p className="text-sm text-gray-600">Отслеживание прогресса и достижений</p>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <CheckIcon className="h-5 w-5 text-blue-600 mt-1 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Обучающие модули</h4>
+                      <p className="text-sm text-gray-600">Специализированные курсы для волонтёров</p>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <CheckIcon className="h-5 w-5 text-blue-600 mt-1 flex-shrink-0" />
+                    <div>
+                      <h4 className="font-semibold text-gray-900">Сертификация</h4>
+                      <p className="text-sm text-gray-600">Выдача сертификатов о прохождении программ</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="bg-blue-50 rounded-lg p-4 mb-6">
+                  <div className="flex items-center gap-2 mb-2">
+                    <ClockIcon className="h-5 w-5 text-blue-600" />
+                    <span className="font-semibold text-blue-800">Продолжительность: 3-6 месяцев</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <UsersIcon className="h-5 w-5 text-blue-600" />
+                    <span className="text-blue-700">До 50 волонтёров в год</span>
+                  </div>
+                </div>
+                
+                <button className="w-full bg-blue-600 text-white py-3 px-4 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                  Зарегистрироваться в программе
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Success Stories */}
+      <div className="bg-gray-50 py-24">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="mx-auto max-w-2xl lg:text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+              Истории успеха
+            </h2>
+            <p className="mt-6 text-lg leading-8 text-gray-600">
+              Результаты наших программ менторства и трекинга
+            </p>
+          </div>
+          
+          <div className="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
+            <div className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
+              <div className="bg-white rounded-lg shadow-md p-6">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                    <span className="text-green-600 font-bold">85%</span>
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Молодых НПО</h3>
+                    <p className="text-sm text-gray-600">Успешно прошли программу менторства</p>
+                  </div>
+                </div>
+                <p className="text-gray-600 text-sm">
+                  Получили регистрацию, первые гранты и стабильное финансирование
+                </p>
+              </div>
+              
+              <div className="bg-white rounded-lg shadow-md p-6">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                    <span className="text-blue-600 font-bold">92%</span>
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Волонтёров</h3>
+                    <p className="text-sm text-gray-600">Завершили программу трекинга</p>
+                  </div>
+                </div>
+                <p className="text-gray-600 text-sm">
+                  Получили навыки лидерства и продолжили работу в НПО
+                </p>
+              </div>
+              
+              <div className="bg-white rounded-lg shadow-md p-6">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center">
+                    <span className="text-purple-600 font-bold">15</span>
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Новых проектов</h3>
+                    <p className="text-sm text-gray-600">Запущены благодаря нашим программам</p>
+                  </div>
+                </div>
+                <p className="text-gray-600 text-sm">
+                  Социальные инициативы, которые изменили жизнь сообществ
+                </p>
+              </div>
             </div>
           </div>
         </div>
