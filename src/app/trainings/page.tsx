@@ -93,7 +93,7 @@ const masterclasses = [
     time: '15:00 (GMT+6)',
     duration: '1.5 часа',
     format: 'Онлайн',
-
+    instructor: 'Аслан Сариев',
     topics: [
       'Типичные ошибки в учёте',
       'Нарушения в отчётности',
@@ -107,6 +107,7 @@ const masterclasses = [
     date: '1 февраля 2025',
     time: '14:00 (GMT+6)',
     duration: '2 часа',
+    instructor: 'Аслан Сариев',
     format: 'Онлайн',
     topics: [
       'Подготовка документов',
