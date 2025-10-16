@@ -93,7 +93,7 @@ const masterclasses = [
     time: '15:00 (GMT+6)',
     duration: '1.5 часа',
     format: 'Онлайн',
-    instructor: 'Айгуль Нурланова',
+
     topics: [
       'Типичные ошибки в учёте',
       'Нарушения в отчётности',
@@ -108,7 +108,6 @@ const masterclasses = [
     time: '14:00 (GMT+6)',
     duration: '2 часа',
     format: 'Онлайн',
-    instructor: 'Марат Кенжебаев',
     topics: [
       'Подготовка документов',
       'Взаимодействие с аудиторами',
