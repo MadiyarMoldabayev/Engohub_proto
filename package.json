@@ -23,6 +23,7 @@
   "license": "MIT",
   "dependencies": {
     "@heroicons/react": "^2.2.0",
+    "@reduxjs/toolkit": "^2.9.1",
     "@types/node": "^20.0.0",
     "@types/react": "^18.0.0",
     "@types/react-dom": "^18.0.0",
@@ -31,6 +32,8 @@
     "postcss": "^8.0.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
+    "react-redux": "^9.2.0",
+    "sass": "^1.93.2",
     "tailwindcss": "^3.0.0",
     "typescript": "^5.0.0"
   },

@@ -1,0 +1,22 @@
+.auth {
+  background: $white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.dashboard {
+  background: $white;
+  height: 100vh;
+  overflow: hidden;
+  @include flex(flex-start, center);
+}
+
+.dashboard__content {
+  width: 100%;
+  height: 100%;
+  padding: 48px 64px;
+  display: flex;
+  flex-direction: column;
+}

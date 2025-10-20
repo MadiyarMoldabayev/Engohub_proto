@@ -1,0 +1,33 @@
+.sidebar {
+  padding: 36px 0;
+  width: 360px;
+  height: 100%;
+  background: $primary;
+  border-right: 1px solid $border;
+  @include flex(space-between, center);
+  flex-direction: column;
+}
+
+.part {
+  width: 100%;
+  @include flex(flex-start, flex-start);
+  flex-direction: column;
+}
+
+.link {
+  width: 100%;
+  padding: 14px 24px;
+  @include flex(flex-start, center);
+  gap: 16px;
+  background: $primary;
+  color: $white;
+  font-size: 18px;
+  line-height: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.link:hover {
+  background: $primary-hover;
+}
