@@ -1,4 +1,4 @@
-import { apiFetch } from "@/lib/api";
+import { apiFetch } from "@/shared/api";
 import { type Project } from ".";
 
 export async function getProjects(): Promise<Project[]> {
