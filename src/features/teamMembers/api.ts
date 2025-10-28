@@ -1,4 +1,4 @@
-import { apiFetch } from "@/shared/api";
+import { apiFetch } from "@/lib/api";
 import { type TeamMember } from ".";
 
 export async function getTeamMembers(): Promise<TeamMember[]> {

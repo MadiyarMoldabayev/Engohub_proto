@@ -1,6 +1,6 @@
 "use client";
 
-import AppSkeleton from "@/shared/components/AppSkeleton";
+import AppSkeleton from "@/lib/components/AppSkeleton";
 
 export default function TrainingsMasterClassesSkeleton() {
   return (

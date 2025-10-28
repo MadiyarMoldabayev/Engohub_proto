@@ -1,4 +1,4 @@
-import { AppSkeleton } from "@/shared/components";
+import { AppSkeleton } from "@/lib/components";
 
 export default function NewsListSkeleton() {
   return (

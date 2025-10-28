@@ -1,4 +1,4 @@
-import { apiFetch } from "@/shared/api";
+import { apiFetch } from "@/lib/api";
 import { type Resource } from ".";
 
 export async function getResources(): Promise<Resource[]> {

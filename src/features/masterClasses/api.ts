@@ -1,4 +1,4 @@
-import { apiFetch } from "@/shared/api";
+import { apiFetch } from "@/lib/api";
 import { type MasterClass } from ".";
 
 export async function getMasterClasses(): Promise<MasterClass[]> {

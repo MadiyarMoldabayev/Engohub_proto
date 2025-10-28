@@ -7,7 +7,7 @@ import {
   PlayIcon,
 } from "@heroicons/react/24/outline";
 import type { Resource } from "@/features/resources";
-import { formatFileSize } from "@/shared/utils";
+import { formatFileSize } from "@/lib/utils";
 
 const icons = [
   ClipboardDocumentListIcon,
