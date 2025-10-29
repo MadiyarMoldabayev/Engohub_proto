@@ -30,7 +30,7 @@ jobs:
           echo "NEXT_PUBLIC_PUBLIC_URL=${{ secrets.NEXT_PUBLIC_PUBLIC_URL }}" >> .env.production
 
       - name: Build project
-        run: npm run export
+        run: npm run build
 
       - name: Deploy built files to production branch
         run: |
