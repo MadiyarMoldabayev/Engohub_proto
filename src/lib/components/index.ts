@@ -1,2 +1,3 @@
 import AppSkeleton from "./AppSkeleton";
-export { AppSkeleton };
+import Wrapper from "./Wrapper";
+export { AppSkeleton, Wrapper };

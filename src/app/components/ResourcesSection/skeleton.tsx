@@ -4,7 +4,7 @@ import AppSkeleton from "@/lib/components/AppSkeleton";
 
 export default function ResourcesSectionSkeleton() {
   return (
-    <div className="py-24 sm:py-32 bg-gray-50">
+    <div className="py-24 sm:py-32 bg-gray-50 dark:bg-gray-950 transition-colors duration-300">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:text-center">
           <AppSkeleton height={20} width={180} className="mx-auto mb-3" />
@@ -17,7 +17,7 @@ export default function ResourcesSectionSkeleton() {
             {Array.from({ length: 6 }).map((_, i) => (
               <div
                 key={i}
-                className="bg-white rounded-lg shadow-sm p-6 border border-gray-100 flex flex-col"
+                className="bg-white dark:bg-gray-800 rounded-lg shadow-sm p-6 border border-gray-100 dark:border-gray-700 flex flex-col transition-colors duration-300"
               >
                 <div className="flex items-center gap-x-4 text-xs mb-4">
                   <AppSkeleton height={20} width={60} borderRadius={12} />
@@ -29,13 +29,13 @@ export default function ResourcesSectionSkeleton() {
                 </div>
 
                 <AppSkeleton count={3} height={14} className="mb-4" />
-
                 <AppSkeleton height={28} width={100} borderRadius={6} />
               </div>
             ))}
           </div>
         </div>
 
+        {/* Кнопка */}
         <div className="mt-16 flex justify-center">
           <AppSkeleton height={44} width={220} borderRadius={8} />
         </div>

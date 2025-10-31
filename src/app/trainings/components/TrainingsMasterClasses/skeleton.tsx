@@ -4,7 +4,7 @@ import AppSkeleton from "@/lib/components/AppSkeleton";
 
 export default function TrainingsMasterClassesSkeleton() {
   return (
-    <section className="py-24 bg-gray-50">
+    <section className="py-24 bg-gray-50 dark:bg-gray-950 transition-colors duration-300">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-16">
           <AppSkeleton height={36} width={280} className="mx-auto mb-4" />
@@ -13,7 +13,10 @@ export default function TrainingsMasterClassesSkeleton() {
 
         <div className="grid gap-12 sm:grid-cols-2">
           {Array.from({ length: 2 }).map((_, i) => (
-            <div key={i} className="bg-white rounded-lg shadow-md p-8 border border-gray-100">
+            <div
+              key={i}
+              className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-8 border border-gray-100 dark:border-gray-700 transition-colors duration-300"
+            >
               <div className="flex items-center gap-3 mb-4">
                 <AppSkeleton circle height={24} width={24} />
                 <AppSkeleton height={20} width={100} />

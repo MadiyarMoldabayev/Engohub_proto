@@ -2,7 +2,7 @@ import { AppSkeleton } from "@/lib/components";
 
 export default function NewsListSkeleton() {
   return (
-    <section className="bg-gray-50 py-24">
+    <section className="bg-gray-50 dark:bg-gray-950 py-24 transition-colors duration-300">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">
           <AppSkeleton width={320} height={36} />
@@ -11,9 +11,12 @@ export default function NewsListSkeleton() {
 
         <div className="mt-16 grid gap-10 sm:grid-cols-2">
           {Array.from({ length: 4 }).map((_, i) => (
-            <div key={i} className="bg-white rounded-lg shadow-md overflow-hidden p-0">
+            <div
+              key={i}
+              className="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-100 dark:border-gray-700 transition-colors duration-300"
+            >
               <div className="w-full">
-                <AppSkeleton height={192} /> {/* h-48 */}
+                <AppSkeleton height={192} />
               </div>
 
               <div className="p-6">

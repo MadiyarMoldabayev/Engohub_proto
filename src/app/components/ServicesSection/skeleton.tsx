@@ -4,7 +4,7 @@ import AppSkeleton from "@/lib/components/AppSkeleton";
 
 export default function ServicesSectionSkeleton() {
   return (
-    <div className="py-24 sm:py-32 bg-gray-50">
+    <div className="py-24 sm:py-32 bg-gray-50 dark:bg-gray-950 transition-colors duration-300">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:text-center">
           <AppSkeleton height={20} width={120} className="mx-auto mb-3" />
@@ -17,7 +17,7 @@ export default function ServicesSectionSkeleton() {
             {Array.from({ length: 4 }).map((_, i) => (
               <div
                 key={i}
-                className="bg-white rounded-lg shadow-md p-6 border border-gray-100 flex flex-col justify-between"
+                className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 border border-gray-100 dark:border-gray-700 flex flex-col justify-between transition-colors duration-300"
               >
                 <div className="text-center mb-6">
                   <AppSkeleton circle height={40} width={40} className="mx-auto mb-4" />

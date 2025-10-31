@@ -24,14 +24,16 @@ interface Props {
 
 export default function ResourcesSection({ resources }: Props) {
   return (
-    <div className="py-24 sm:py-32 bg-gray-50">
+    <section className="py-24 sm:py-32 bg-gray-50 dark:bg-gray-950 transition-colors duration-500">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:text-center">
-          <h2 className="text-base font-semibold leading-7 text-primary-600">Ресурсы и обучение</h2>
-          <p className="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <h2 className="text-base font-semibold leading-7 text-primary-600 dark:text-primary-400">
+            Ресурсы и обучение
+          </h2>
+          <p className="mt-2 text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100 sm:text-4xl">
             Библиотека знаний
           </p>
-          <p className="mt-6 text-lg leading-8 text-gray-600">
+          <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300">
             Практические статьи, шаблоны и чек-листы по финансам, управлению и комплаенсу. Получайте
             бесплатные материалы и анонсы мастер-классов.
           </p>
@@ -44,26 +46,31 @@ export default function ResourcesSection({ resources }: Props) {
               return (
                 <div
                   key={resource.title}
-                  className="card hover:shadow-xl transition-all duration-200"
+                  className="card bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-6 shadow-sm hover:shadow-xl dark:hover:shadow-primary-700/30 transition-all duration-300"
                 >
                   <div className="flex items-center gap-x-4 text-xs mb-4">
-                    <span className="bg-primary-100 text-primary-600 px-2 py-1 rounded-full font-medium">
+                    <span className="bg-primary-100 text-primary-600 dark:bg-gray-950 dark:text-primary-400 px-2 py-1 rounded-full font-medium">
                       {resource.type}
                     </span>
                   </div>
 
                   <div className="flex items-center gap-x-3 mb-4">
-                    <Icon className="h-6 w-6 flex-none text-primary-600" aria-hidden="true" />
-                    <h3 className="text-lg font-semibold leading-7 text-gray-900">
+                    <Icon
+                      className="h-6 w-6 flex-none text-primary-600 dark:text-primary-400"
+                      aria-hidden="true"
+                    />
+                    <h3 className="text-lg font-semibold leading-7 text-gray-900 dark:text-gray-100">
                       {resource.title}
                     </h3>
                   </div>
 
-                  <p className="text-base leading-7 text-gray-600 mb-4">{resource.description}</p>
+                  <p className="text-base leading-7 text-gray-600 dark:text-gray-300 mb-4">
+                    {resource.description}
+                  </p>
 
                   <Link
                     href="/resources"
-                    className="text-primary-600 hover:text-primary-700 font-medium text-sm"
+                    className="text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors duration-200"
                   >
                     Подробнее →
                   </Link>
@@ -74,11 +81,14 @@ export default function ResourcesSection({ resources }: Props) {
         </div>
 
         <div className="mt-16 flex justify-center">
-          <Link href="/resources" className="btn-primary">
+          <Link
+            href="/resources"
+            className="btn-primary dark:bg-primary-500 dark:hover:bg-primary-400"
+          >
             Перейти в библиотеку
           </Link>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

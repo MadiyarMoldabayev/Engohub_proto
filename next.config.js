@@ -12,7 +12,7 @@ const nextConfig = {
     CUSTOM_KEY: process.env.CUSTOM_KEY,
   },
   sassOptions: {
-    includePaths: [path.join(process.cwd(), "src/assets/scss/lib")],
+    includePaths: [path.join(process.cwd(), "src/lib/assets/scss")],
     prependData: `
       @import "variables.scss";
       @import "mixins.scss";

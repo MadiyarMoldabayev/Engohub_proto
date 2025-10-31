@@ -2,7 +2,7 @@ import { AppSkeleton } from "@/lib/components";
 
 export default function PublicationsListSkeleton() {
   return (
-    <section className="py-24 bg-white">
+    <section className="py-24 bg-white dark:bg-gray-950 transition-colors duration-300">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">
           <AppSkeleton width={320} height={36} />
@@ -11,7 +11,10 @@ export default function PublicationsListSkeleton() {
 
         <div className="mt-16 space-y-6">
           {Array.from({ length: 4 }).map((_, i) => (
-            <div key={i} className="bg-white rounded-lg shadow-md border border-gray-100 p-6">
+            <div
+              key={i}
+              className="bg-white dark:bg-gray-800 rounded-lg shadow-md border border-gray-100 dark:border-gray-700 p-6 transition-colors duration-300"
+            >
               <div className="flex flex-col sm:flex-row sm:justify-between">
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-2">
