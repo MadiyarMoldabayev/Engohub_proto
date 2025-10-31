@@ -26,11 +26,7 @@ export default function NewsList({ news }: Props) {
               className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-lg shadow-md hover:shadow-xl dark:hover:shadow-primary-900/20 transition-all overflow-hidden"
             >
               <div className="h-48 bg-gray-200 dark:bg-gray-800 flex items-center justify-center overflow-hidden">
-                {n.image ? (
-                  <img src={n.image} alt={n.title} className="object-cover w-full h-full" />
-                ) : (
-                  <DocumentTextIcon className="h-16 w-16 text-gray-400 dark:text-gray-500" />
-                )}
+                <DocumentTextIcon className="h-16 w-16 text-gray-400 dark:text-gray-500" />
               </div>
 
               <div className="p-6">
@@ -61,3 +57,9 @@ export default function NewsList({ news }: Props) {
     </section>
   );
 }
+
+// {n.image ? (
+//                   <img src={n.image} alt={n.title} className="object-cover w-full h-full" />
+//                 ) : (
+//                   <DocumentTextIcon className="h-16 w-16 text-gray-400 dark:text-gray-500" />
+//                 )}

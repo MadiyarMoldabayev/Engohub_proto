@@ -76,7 +76,7 @@ export default function ResourcesGrid({ resources }: { resources: Resource[] }) 
 
                   <div className="flex items-center justify-between text-xs text-gray-500 dark:text-gray-400 mb-4">
                     <span>
-                      {r.format.toUpperCase()} • {formatFileSize(r.size)}
+                      {r.format.toUpperCase()}• {formatFileSize(r.size)}
                     </span>
                     <span>⭐ {r.rating}</span>
                   </div>

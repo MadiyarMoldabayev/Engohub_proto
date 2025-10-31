@@ -4,22 +4,22 @@ import ResourcesList from "./ResourcesList";
 import ResourcesListSkeleton from "./skeleton";
 import ResourcesHero from "../ResourcesHero";
 
-export default function ResourcesSectionWrapper() {
-  return (
-    <Suspense
-      fallback={
-        <>
-          <ResourcesHero />
-          <ResourcesListSkeleton />
-        </>
-      }
-    >
-      <ResourcesSectionContent />
-    </Suspense>
-  );
-}
+// export default function ResourcesSectionWrapper() {
+//   return (
+//     <Suspense
+//       fallback={
+//         <>
+//           <ResourcesHero />
+//           <ResourcesListSkeleton />
+//         </>
+//       }
+//     >
+//       <ResourcesSectionContent />
+//     </Suspense>
+//   );
+// }
 
-async function ResourcesSectionContent() {
+export default async function ResourcesSectionContent() {
   const resources = await getResources();
 
   const categories = ["Все", ...Array.from(new Set(resources.map(r => r.category)))];

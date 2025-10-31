@@ -1,21 +1,24 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL!;
+import { API_URL } from "./config";
 
-async function apiFetch<T>(endpoint: string, options: RequestInit = {}): Promise<T> {
-  const res = await fetch(`${API_URL}${endpoint}`, {
-    ...options,
-    headers: {
-      "Content-Type": "application/json",
-      ...(options.headers || {}),
-    },
-    cache: "no-store",
-  });
+export async function apiFetch<T>(endpoint: string, options: RequestInit = {}): Promise<T> {
+  try {
+    const res = await fetch(`${API_URL}${endpoint}`, {
+      ...options,
+      headers: {
+        "Content-Type": "application/json",
+        ...(options.headers || {}),
+      },
+      next: { revalidate: 60 },
+    });
 
-  if (!res.ok) {
-    const errorText = await res.text();
-    throw new Error(`HTTP ${res.status}: ${errorText}`);
+    if (!res.ok) {
+      console.error(`API error: ${res.status} ${res.statusText}`);
+      return [] as unknown as T;
+    }
+
+    return (await res.json()) as T;
+  } catch (error) {
+    console.error("apiFetch failed:", error);
+    return [] as unknown as T;
   }
-
-  return (await res.json()) as T;
 }
-
-export { apiFetch };

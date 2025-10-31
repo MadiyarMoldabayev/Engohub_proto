@@ -1,5 +1,4 @@
 import { Metadata } from "next";
-import { getTeamMembers } from "@/features/teamMembers";
 import AboutHero from "./components/AboutHero";
 import AboutMissionVision from "./components/AboutMissionVision";
 import AboutValues from "./components/AboutValues";

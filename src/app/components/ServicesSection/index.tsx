@@ -3,15 +3,15 @@ import { getPricing } from "@/features/pricing";
 import ServicesSection from "./ServicesSection";
 import ServicesSectionSkeleton from "./skeleton";
 
-export default function ServicesSectionWrapper() {
-  return (
-    <Suspense fallback={<ServicesSectionSkeleton />}>
-      <ServicesSectionContent />
-    </Suspense>
-  );
-}
+// export default function ServicesSectionWrapper() {
+//   return (
+//     <Suspense fallback={<ServicesSectionSkeleton />}>
+//       <ServicesSectionContent />
+//     </Suspense>
+//   );
+// }
 
-async function ServicesSectionContent() {
+export default async function ServicesSectionContent() {
   const services = await getPricing();
   return <ServicesSection services={services} />;
 }

@@ -3,15 +3,15 @@ import { getResources } from "@/features/resources/api";
 import ResourcesSection from "./ResourcesSection";
 import ResourcesSectionSkeleton from "./skeleton";
 
-export default function ResourcesSectionWrapper() {
-  return (
-    <Suspense fallback={<ResourcesSectionSkeleton />}>
-      <ResourcesSectionContent />
-    </Suspense>
-  );
-}
+// export default function ResourcesSectionWrapper() {
+//   return (
+//     <Suspense fallback={<ResourcesSectionSkeleton />}>
+//       <ResourcesSectionContent />
+//     </Suspense>
+//   );
+// }
 
-async function ResourcesSectionContent() {
+export default async function ResourcesSectionContent() {
   const resources = await getResources();
   return <ResourcesSection resources={resources} />;
 }
