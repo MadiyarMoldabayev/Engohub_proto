@@ -61,7 +61,7 @@ export default function FeaturesSection() {
   return (
     <section
       ref={sectionRef}
-      className="py-24 sm:py-32 bg-white dark:bg-gray-900 transition-colors duration-500"
+      className="py-24 sm:py-32 bg-sky-100 dark:bg-gray-900 transition-colors duration-500"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:max-w-none">
@@ -91,7 +91,7 @@ export default function FeaturesSection() {
             {stats.map((stat, index) => (
               <div
                 key={stat.name}
-                className="flex flex-col bg-gray-400/5 dark:bg-gray-800/50 p-8 hover:bg-gray-400/10 dark:hover:bg-gray-700/50 transition-colors duration-300 group"
+                className="flex flex-col bg-sky-50 dark:bg-gray-800/50 p-8 hover:bg-sky-50/10 dark:hover:bg-gray-700/50 transition-colors duration-300 group"
               >
                 <dt className="text-sm font-semibold leading-6 text-gray-600 dark:text-gray-300 flex items-center justify-center gap-2 group-hover:text-gray-700 dark:group-hover:text-gray-200 transition-colors duration-300">
                   <stat.icon className="h-5 w-5 text-primary-600 dark:text-primary-400 group-hover:scale-110 transition-transform duration-300" />

@@ -30,7 +30,7 @@ const keyDirections = [
 
 export default function AboutSection() {
   return (
-    <section className="py-24 sm:py-32 bg-white dark:bg-gray-900 transition-colors duration-500">
+    <section className="py-24 sm:py-32 bg-sky-100 dark:bg-gray-900 transition-colors duration-500">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:mx-0 text-center lg:text-left">
           <h2 className="text-base font-semibold leading-7 text-primary-600 dark:text-primary-400">
@@ -55,7 +55,7 @@ export default function AboutSection() {
             {keyDirections.map(direction => (
               <div
                 key={direction.name}
-                className="flex flex-col text-center bg-gray-50 dark:bg-gray-900/40 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300"
+                className="flex flex-col text-center bg-sky-50 dark:bg-gray-800/40 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300"
               >
                 <dt className="flex items-center justify-center gap-x-3 text-base font-semibold leading-7 text-gray-900 dark:text-gray-100 mb-4">
                   <CheckIcon
@@ -75,7 +75,7 @@ export default function AboutSection() {
         <div className="mt-16 flex justify-center">
           <Link
             href="/about"
-            className="btn-secondary dark:bg-gray-800 dark:text-gray-100 dark:border-gray-700 dark:hover:bg-gray-700"
+            className="btn-primary dark:bg-gray-800 dark:text-gray-100 dark:border-gray-700 dark:hover:bg-gray-700"
           >
             Подробнее о нас
           </Link>
