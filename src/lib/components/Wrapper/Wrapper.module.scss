@@ -1,0 +1,61 @@
+/* === Базовые стили для тела === */
+.body {
+  transition: all 0.3s ease;
+}
+
+.themeDefault {
+  opacity: 1;
+}
+
+.themeDark {
+  background-color: #111827;
+  color: #f9fafb;
+
+  a {
+    color: #93c5fd;
+  }
+
+  header,
+  nav,
+  footer {
+    background-color: #1f2937;
+    color: #f3f4f6;
+  }
+
+  button,
+  select {
+    background-color: #374151;
+    color: #f3f4f6;
+    border-color: #4b5563;
+  }
+}
+
+.themeBW {
+  filter: grayscale(100%);
+
+  main {
+    filter: grayscale(100%);
+  }
+
+  img {
+    filter: grayscale(100%);
+  }
+}
+
+.fontSm {
+  zoom: 1;
+}
+
+.fontMd {
+  zoom: 1.1;
+}
+
+.fontLg {
+  zoom: 1.25;
+}
+
+.hideImages img,
+.hideImages picture,
+.hideImages video {
+  display: none !important;
+}
