@@ -8,19 +8,28 @@ import {
   ClockIcon,
   CheckIcon,
 } from "@heroicons/react/24/outline";
+import { BsLinkedin, BsInstagram, BsFacebook } from "react-icons/bs";
 
 const contactInfo = {
-  address: "Астана, ул. Тәуелсіздік, 56/3",
-  email: "info@ngoconsult.kz",
+  address: "Астана, мкр. Самал, 12",
+  email: "info@sengroup.one",
   phone: "+7 (7172) 123-456",
   workingHours: "Пн-Пт: 9:00 - 18:00 (GMT+6)",
   languages: ["Русский", "Казахский", "Английский"],
 };
 
 const socialMedia = [
-  { name: "Facebook", url: "https://facebook.com/ngoconsult", icon: "📘" },
-  { name: "Instagram", url: "https://instagram.com/ngoconsult", icon: "📷" },
-  { name: "LinkedIn", url: "https://linkedin.com/company/ngoconsult", icon: "💼" },
+  {
+    name: "Facebook",
+    url: "https://facebook.com/ngoconsult",
+    icon: <BsFacebook size={24} />,
+  },
+  { name: "Instagram", url: "https://instagram.com/ngoconsult", icon: <BsInstagram size={24} /> },
+  {
+    name: "LinkedIn",
+    url: "https://linkedin.com/company/ngoconsult",
+    icon: <BsLinkedin size={24} />,
+  },
 ];
 
 export default function ContactPage() {
@@ -72,7 +81,6 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen bg-white dark:bg-gray-950 transition-colors duration-500">
-      {/* Hero Section */}
       <div className="bg-gradient-to-r from-primary-600 to-primary-800 dark:from-primary-900 dark:to-primary-900 py-24 transition-colors">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="text-center">
@@ -236,7 +244,7 @@ export default function ContactPage() {
                       required
                       checked={formData.consent}
                       onChange={handleInputChange}
-                      className="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 dark:border-gray-600 rounded mt-1"
+                      className="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 dark:border-gray-600 rounded mt-1 accent-primary-600"
                     />
                     <label
                       htmlFor="consent"
@@ -317,7 +325,7 @@ export default function ContactPage() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      <span className="text-lg">{social.icon}</span>
+                      <span className="text-lg text-primary-600">{social.icon}</span>
                     </a>
                   ))}
                 </div>
@@ -331,7 +339,7 @@ export default function ContactPage() {
                   <div className="text-center text-gray-500 dark:text-gray-400">
                     <MapPinIcon className="h-12 w-12 mx-auto mb-2" />
                     <p>Карта Google Maps</p>
-                    <p className="text-sm">ул. Тәуелсіздік, 56/3, Астана</p>
+                    <p className="text-sm">мкр. Самал, 12, Астана</p>
                   </div>
                 </div>
               </div>

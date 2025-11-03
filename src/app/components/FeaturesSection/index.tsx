@@ -61,7 +61,7 @@ export default function FeaturesSection() {
   return (
     <section
       ref={sectionRef}
-      className="py-24 sm:py-32 bg-sky-100 dark:bg-gray-900 transition-colors duration-500"
+      className="py-24 sm:py-32 bg-primary-100 dark:bg-gray-900 transition-colors duration-500"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:max-w-none">

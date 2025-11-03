@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import logo from "@/lib/assets/img/white-logo.png";
 
 const navigation = {
   main: [
@@ -42,12 +44,10 @@ export default function Footer() {
       </h2>
 
       <div className="mx-auto max-w-7xl px-6 pb-10 pt-16 sm:pt-24 lg:px-8 lg:pt-32">
-        {/* Основная сетка 1fr 2fr */}
         <div className="grid gap-12 lg:grid-cols-[3fr_7fr]">
-          {/* Левая колонка */}
           <div className="space-y-6">
             <Link href="/" className="flex items-center">
-              <span className="text-2xl font-bold text-white">NGO Consult Hub</span>
+              <Image src={logo} height={64} width={151} alt="SEN Group" />
             </Link>
             <p className="text-sm leading-6 text-gray-400 max-w-sm">
               Помогаем НПО Казахстана и Центральной Азии быть прозрачными, устойчивыми и
@@ -214,7 +214,7 @@ export default function Footer() {
 
         <div className="mt-16 border-t border-white/10 pt-8 text-center">
           <p className="text-xs leading-5 text-gray-400">
-            &copy; 2024 NGO Consult Hub. Все права защищены.
+            &copy; {new Date().getFullYear()} SEN Group. Все права защищены.
           </p>
         </div>
       </div>

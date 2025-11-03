@@ -5,7 +5,7 @@ import ServicesPricingSection from "./components/ServicesPricing";
 import ServicesListSection from "./components/ServicesList";
 
 export const metadata: Metadata = {
-  title: "Услуги - NGO Consult Hub",
+  title: "Услуги - SEN Group",
   description: "Комплексные решения для НПО: от базового учёта до полной цифровизации.",
 };
 

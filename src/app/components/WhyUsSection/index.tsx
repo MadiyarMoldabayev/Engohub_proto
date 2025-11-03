@@ -31,7 +31,7 @@ const advantages = [
 
 export default function WhyUsSection() {
   return (
-    <section className="py-24 sm:py-32 bg-sky-100 dark:bg-gray-900 transition-colors duration-500">
+    <section className="py-24 sm:py-32 bg-primary-100 dark:bg-gray-900 transition-colors duration-500">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:text-center">
           <h2 className="text-base font-semibold leading-7 text-primary-600 dark:text-primary-400">

@@ -30,7 +30,7 @@ const keyDirections = [
 
 export default function AboutSection() {
   return (
-    <section className="py-24 sm:py-32 bg-sky-100 dark:bg-gray-900 transition-colors duration-500">
+    <section className="py-24 sm:py-32 bg-primary-100 dark:bg-gray-900 transition-colors duration-500">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:mx-0 text-center lg:text-left">
           <h2 className="text-base font-semibold leading-7 text-primary-600 dark:text-primary-400">
@@ -40,8 +40,8 @@ export default function AboutSection() {
             Коротко о нас
           </p>
           <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300">
-            NGO Consult Hub — общественный фонд из Астаны. Мы объединяем экспертизу в финансах,
-            праве и управлении, обучаем командам и цифровизируем процессы НПО. Наша цель — повысить
+            SEN Group — общественный фонд из Астаны. Мы объединяем экспертизу в финансах, праве и
+            управлении, обучаем командам и цифровизируем процессы НПО. Наша цель — повысить
             результативность и доверие к сектору.
           </p>
         </div>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { CheckIcon, XMarkIcon, ArrowRightIcon } from "@heroicons/react/24/outline";
 import { type Pricing } from "@/features/pricing";
 
@@ -36,8 +37,10 @@ export default function ServicesPricing({ pricing }: Props) {
 
               <div className="p-6">
                 <div className="text-center mb-6">
-                  <img
+                  <Image
                     src={item.icon}
+                    width={32}
+                    height={32}
                     className="h-8 w-8 mx-auto text-primary-600 dark:text-primary-400 mb-4"
                     alt={item.name}
                   />

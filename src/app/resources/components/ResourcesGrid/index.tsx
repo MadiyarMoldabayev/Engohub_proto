@@ -64,7 +64,7 @@ export default function ResourcesGrid({ resources }: { resources: Resource[] }) 
                     <span className="bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-300 px-2 py-1 text-xs font-medium rounded-full">
                       {r.type}
                     </span>
-                    <span className="bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300 px-2 py-1 text-xs font-medium rounded-full">
+                    <span className="bg-primary-100 text-primary-600 dark:bg-gray-950 dark:text-primary-400 px-2 py-1 text-xs font-medium rounded-full">
                       {r.category}
                     </span>
                   </div>

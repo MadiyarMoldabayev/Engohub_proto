@@ -6,7 +6,7 @@ import AboutTeamSection from "./components/AboutTeam";
 import AboutGoals from "./components/AboutGoals";
 
 export const metadata: Metadata = {
-  title: "О нас - NGO Consult Hub",
+  title: "О нас - SEN Group",
   description: "Узнайте о нашей миссии, видении, ценностях и команде экспертов.",
 };
 
