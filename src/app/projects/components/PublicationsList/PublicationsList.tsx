@@ -1,5 +1,5 @@
 import { type Publication } from "@/features/publications";
-import { formatDate } from "@/lib/utils";
+import { formatDate } from "@/lib/utils/utils";
 
 interface Props {
   publications: Publication[];

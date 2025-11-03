@@ -1,6 +1,6 @@
 import { DocumentTextIcon } from "@heroicons/react/24/outline";
 import { type News } from "@/features/news";
-import { formatDate, stripHTML } from "@/lib/utils";
+import { formatDate, stripHTML } from "@/lib/utils/utils";
 
 interface Props {
   news: News[];

@@ -4,8 +4,8 @@ import cn from "classnames";
 import { Inter } from "next/font/google";
 import { useAppSelector } from "@/lib/redux/hooks";
 import { RootState } from "@/lib/redux/store";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import Header from "@/app/components/Header";
+import Footer from "@/app/components/Footer";
 import styles from "./Wrapper.module.scss";
 
 const inter = Inter({ subsets: ["latin"] });

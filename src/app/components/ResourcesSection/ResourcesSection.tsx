@@ -49,7 +49,7 @@ export default function ResourcesSection({ resources }: Props) {
                   className="card bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-6 shadow-sm hover:shadow-xl dark:hover:shadow-primary-700/30 transition-all duration-300"
                 >
                   <div className="flex items-center gap-x-4 text-xs mb-4">
-                    <span className="bg-primary-100 text-primary-600 dark:bg-gray-950 dark:text-primary-400 px-2 py-1 rounded-full font-medium">
+                    <span className="bg-primary-50 text-primary-600 dark:bg-gray-950 dark:text-primary-400 px-2 py-1 rounded-full font-medium">
                       {resource.type}
                     </span>
                   </div>

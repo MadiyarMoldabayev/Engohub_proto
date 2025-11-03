@@ -74,7 +74,7 @@ export default function FeaturesSection() {
               Наши результаты
             </h2>
             <p
-              className={`mt-4 text-lg leading-8 text-gray-600 dark:text-gray-300 transition-all duration-1000 delay-300 ${
+              className={`mt-4 text-lg leading-8 text-gray-700 dark:text-gray-300 transition-all duration-1000 delay-300 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             >
@@ -91,7 +91,7 @@ export default function FeaturesSection() {
             {stats.map((stat, index) => (
               <div
                 key={stat.name}
-                className="flex flex-col bg-sky-50 dark:bg-gray-800/50 p-8 hover:bg-sky-50/10 dark:hover:bg-gray-700/50 transition-colors duration-300 group"
+                className="flex flex-col bg-primary-50 dark:bg-gray-800/50 p-8 hover:bg-sky-50/10 dark:hover:bg-gray-700/50 transition-colors duration-300 group"
               >
                 <dt className="text-sm font-semibold leading-6 text-gray-600 dark:text-gray-300 flex items-center justify-center gap-2 group-hover:text-gray-700 dark:group-hover:text-gray-200 transition-colors duration-300">
                   <stat.icon className="h-5 w-5 text-primary-600 dark:text-primary-400 group-hover:scale-110 transition-transform duration-300" />
