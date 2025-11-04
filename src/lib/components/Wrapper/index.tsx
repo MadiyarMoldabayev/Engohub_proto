@@ -6,6 +6,7 @@ import { useAppSelector } from "@/lib/redux/hooks";
 import { RootState } from "@/lib/redux/store";
 import Header from "@/app/components/Header";
 import Footer from "@/app/components/Footer";
+import Assistent from "../Assistent";
 import styles from "./Wrapper.module.scss";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -29,6 +30,7 @@ export default function Wrapper({ children }: { children: React.ReactNode }) {
     >
       <Header />
       <main className="min-h-screen">{children}</main>
+      <Assistent />
       <Footer />
     </body>
   );

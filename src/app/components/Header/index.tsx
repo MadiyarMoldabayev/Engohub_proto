@@ -16,8 +16,8 @@ import {
   FontSize,
   Theme,
 } from "@/lib/redux/slices/accessibilitySlice";
-import logo from "@/lib/assets/img/primary-logo.png";
-import darkModeLogo from "@/lib/assets/img/white-logo.png";
+import logo from "@/lib/assets/img/mark-logo.png";
+import darkModeLogo from "@/lib/assets/img/white-mark-logo.png";
 import styles from "./Header.module.scss";
 
 const navigation = [
@@ -134,7 +134,7 @@ export default function Header() {
               <Image
                 src={accessibility.enabled && accessibility.theme === "dark" ? darkModeLogo : logo}
                 height={48}
-                width={113}
+                width={48}
                 alt="SEN Group"
               />
             </Link>

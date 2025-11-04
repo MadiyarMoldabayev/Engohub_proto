@@ -8,27 +8,21 @@ import {
   ClockIcon,
   CheckIcon,
 } from "@heroicons/react/24/outline";
-import { BsLinkedin, BsInstagram, BsFacebook } from "react-icons/bs";
+import { FaWhatsapp } from "react-icons/fa";
 
 const contactInfo = {
   address: "Астана, мкр. Самал, 12",
   email: "info@sengroup.one",
-  phone: "+7 (7172) 123-456",
-  workingHours: "Пн-Пт: 9:00 - 18:00 (GMT+6)",
+  phone: "+7 (778) 625-19-24",
+  workingHours: "Пн-Пт: 10:00 - 19:00 (GMT+5)",
   languages: ["Русский", "Казахский", "Английский"],
 };
-
+// wp add, remove maps
 const socialMedia = [
   {
-    name: "Facebook",
-    url: "https://facebook.com/ngoconsult",
-    icon: <BsFacebook size={24} />,
-  },
-  { name: "Instagram", url: "https://instagram.com/ngoconsult", icon: <BsInstagram size={24} /> },
-  {
-    name: "LinkedIn",
-    url: "https://linkedin.com/company/ngoconsult",
-    icon: <BsLinkedin size={24} />,
+    name: "WhatsApp",
+    url: "https://wa.me/77786251924",
+    icon: <FaWhatsapp size={24} />,
   },
 ];
 
@@ -331,7 +325,7 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <div className="mt-8">
+              {/* <div className="mt-8">
                 <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-3">
                   Как нас найти
                 </h3>
@@ -342,7 +336,7 @@ export default function ContactPage() {
                     <p className="text-sm">мкр. Самал, 12, Астана</p>
                   </div>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

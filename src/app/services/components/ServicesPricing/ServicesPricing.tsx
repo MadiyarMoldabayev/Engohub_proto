@@ -63,7 +63,7 @@ export default function ServicesPricing({ pricing }: Props) {
                     <ul className="space-y-2">
                       {item.features.map((feature, i) => (
                         <li key={i} className="flex gap-2 text-sm text-gray-600 dark:text-gray-300">
-                          <CheckIcon className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5" />
+                          <CheckIcon className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5 shrink-0" />
                           {feature}
                         </li>
                       ))}
