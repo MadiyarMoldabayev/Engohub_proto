@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { CheckIcon } from "@heroicons/react/24/outline";
 import { Pricing } from "@/features/pricing";
@@ -48,7 +49,13 @@ export default function ServicesSection({ services }: Props) {
 
                 <div className="text-center">
                   <div className="group-hover:scale-110 transition-transform duration-300">
-                    <img src={service.icon} alt={service.name} className="h-8 w-8 mx-auto mb-4" />
+                    <Image
+                      src={service.icon}
+                      alt={service.name}
+                      width={32}
+                      height={32}
+                      className="h-8 w-8 mx-auto mb-4"
+                    />
                   </div>
                   <h3 className="text-xl font-bold text-gray-900 dark:text-gray-100 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-300">
                     {service.name}

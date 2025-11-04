@@ -6,7 +6,7 @@ import PublicationsSection from "./components/PublicationsList";
 import NewsletterSection from "./components/NewsletterSection";
 
 export const metadata: Metadata = {
-  title: "Проекты и новости - NGO Consult Hub",
+  title: "Проекты и новости - SEN Group",
   description:
     "Актуальные проекты, новости и публикации о развитии НПО в Казахстане и Центральной Азии.",
 };

@@ -31,7 +31,7 @@ const advantages = [
 
 export default function WhyUsSection() {
   return (
-    <section className="py-24 sm:py-32 bg-sky-100 dark:bg-gray-900 transition-colors duration-500">
+    <section className="py-24 sm:py-32 bg-primary-100 dark:bg-gray-900 transition-colors duration-500">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:text-center">
           <h2 className="text-base font-semibold leading-7 text-primary-600 dark:text-primary-400">
@@ -40,7 +40,7 @@ export default function WhyUsSection() {
           <p className="mt-2 text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100 sm:text-4xl">
             Наши преимущества
           </p>
-          <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300">
+          <p className="mt-6 text-lg leading-8 text-gray-700 dark:text-gray-300">
             Мы создаём ценность для НПО через глубокую экспертизу, комплексный подход и понимание
             специфики работы в Центральной Азии.
           </p>
@@ -51,7 +51,7 @@ export default function WhyUsSection() {
             {advantages.map(advantage => (
               <div
                 key={advantage.name}
-                className="flex flex-col bg-sky-50 dark:bg-gray-800/40 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300"
+                className="flex flex-col bg-primary-50 dark:bg-gray-800/40 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300"
               >
                 <dt className="flex items-center gap-x-3 text-base font-semibold leading-7 text-gray-900 dark:text-gray-100">
                   <advantage.icon
@@ -60,7 +60,7 @@ export default function WhyUsSection() {
                   />
                   {advantage.name}
                 </dt>
-                <dd className="mt-4 flex flex-auto flex-col text-base leading-7 text-gray-600 dark:text-gray-300">
+                <dd className="mt-4 flex flex-auto flex-col text-base leading-7 text-gray-700 dark:text-gray-300">
                   <p className="flex-auto">{advantage.description}</p>
                 </dd>
               </div>

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import cn from "classnames";
 import Link from "next/link";
+import Image from "next/image";
 import { Bars3Icon, XMarkIcon, Cog8ToothIcon } from "@heroicons/react/24/outline";
 import { EyeIcon, EyeSlashIcon, CheckIcon } from "@heroicons/react/24/solid";
 import { useAppDispatch, useAppSelector } from "@/lib/redux/hooks";
@@ -15,6 +16,8 @@ import {
   FontSize,
   Theme,
 } from "@/lib/redux/slices/accessibilitySlice";
+import logo from "@/lib/assets/img/mark-logo.png";
+import darkModeLogo from "@/lib/assets/img/white-mark-logo.png";
 import styles from "./Header.module.scss";
 
 const navigation = [
@@ -111,7 +114,9 @@ export default function Header() {
                   })}
                   onClick={toggleShowImages}
                 >
-                  <CheckIcon width={20} height={20} color="#fff" />
+                  {accessibility.enabled && accessibility.showImages && (
+                    <CheckIcon width={20} height={20} color="#fff" />
+                  )}
                 </div>
               </div>
             </div>
@@ -126,9 +131,12 @@ export default function Header() {
         >
           <div className="flex lg:flex-1">
             <Link href="/" className="-m-1.5 p-1.5">
-              <span className="text-2xl font-bold text-primary-600 dark:text-primary-400 transition-colors">
-                NGO Consult Hub
-              </span>
+              <Image
+                src={accessibility.enabled && accessibility.theme === "dark" ? darkModeLogo : logo}
+                height={48}
+                width={48}
+                alt="SEN Group"
+              />
             </Link>
           </div>
 
@@ -155,7 +163,7 @@ export default function Header() {
           </div>
 
           <div className="hidden lg:flex lg:flex-1 lg:justify-end gap-8">
-            <button onClick={toggleAccessibilityMode}>
+            <button type="button" onClick={toggleAccessibilityMode}>
               {accessibility.enabled ? (
                 <EyeSlashIcon width={24} className="text-gray-500 dark:text-gray-300" />
               ) : (
@@ -177,9 +185,14 @@ export default function Header() {
             <div className="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white dark:bg-gray-900 px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 dark:sm:ring-gray-700 transition-colors">
               <div className="flex items-center justify-between">
                 <Link href="/" className="-m-1.5 p-1.5">
-                  <span className="text-2xl font-bold text-primary-600 dark:text-primary-400">
-                    NGO Consult Hub
-                  </span>
+                  <Image
+                    src={
+                      accessibility.enabled && accessibility.theme === "dark" ? darkModeLogo : logo
+                    }
+                    height={40}
+                    width={100}
+                    alt="SEN Group"
+                  />
                 </Link>
                 <button
                   type="button"

@@ -26,7 +26,7 @@ export default function TrainingsMasterClasses({ masterСlasses }: Props) {
             >
               <div className="flex items-center gap-3 mb-4">
                 <PlayIcon className="h-6 w-6 text-primary-600 dark:text-primary-400" />
-                <span className="bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-300 px-2 py-1 text-sm font-medium rounded-full">
+                <span className="bg-primary-50 text-primary-600 dark:bg-gray-950 dark:text-primary-400 px-2 py-1 text-sm font-medium rounded-full">
                   Бесплатно
                 </span>
               </div>

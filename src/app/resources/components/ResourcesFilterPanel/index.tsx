@@ -115,7 +115,7 @@ export default function ResourcesFilterPanel({ resources, categories, types, for
               checked={showFeatured}
               onChange={e => setShowFeatured(e.target.checked)}
               className="h-4 w-4 text-primary-600 border-gray-300 dark:border-gray-600 rounded 
-                         bg-white dark:bg-gray-800 focus:ring-primary-500"
+                         bg-white dark:bg-gray-800 focus:ring-primary-500 accent-primary-600"
             />
             <label
               htmlFor="featured"

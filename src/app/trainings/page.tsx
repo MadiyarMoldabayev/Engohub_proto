@@ -7,7 +7,7 @@ import TrainingsSuccess from "./components/TrainingsSuccess";
 import TrainingsCorporate from "./components/TrainingsCorporate";
 
 export const metadata: Metadata = {
-  title: "Обучение и тренинги - NGO Consult Hub",
+  title: "Обучение и тренинги - SEN Group",
   description:
     "Профессиональные курсы и мастер-классы для НПО по финансам, управлению и цифровизации.",
 };
