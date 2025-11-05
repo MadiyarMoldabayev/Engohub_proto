@@ -24,7 +24,7 @@ export default function FAQSection({ faqs, activeIndex, setActiveIndex }: Props)
               activeIndex === idx ? "bg-primary-50  border-primary-600" : "border-gray-300"
             }`}
           >
-            <div className="flex justify-between">
+            <div className="flex justify-between cursor-pointer" onClick={() => toggleFAQ(idx)}>
               <h6
                 className={`text-md text-gray-900 font-bold ${
                   activeIndex === idx && "text-primary-600"
@@ -32,7 +32,7 @@ export default function FAQSection({ faqs, activeIndex, setActiveIndex }: Props)
               >
                 {item.question}
               </h6>
-              <button onClick={() => toggleFAQ(idx)} className="transition-transform duration-300">
+              <button className="transition-transform duration-300">
                 <FiPlus
                   size={20}
                   className={`transform transition-transform duration-300`}
